@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-11-29 18:39:30 UTC",
+  "timestamp": "2026-11-29 19:18:15 UTC",
   "mode": "distribution + manifest + conditional EXTVLCOPT + oEmbed check",
-  "elapsed_sec": 1.02,
+  "elapsed_sec": 3.59,
   "oembed_check": {
     "enabled": true,
-    "checked_this_run": 8,
-    "unique_ids": 18660,
+    "checked_this_run": 122,
+    "unique_ids": 18557,
     "remove_embed_disabled": true
   },
   "orphan_outputs": [
@@ -48,14 +48,12 @@
     },
     {
       "file": "kovboy.m3u",
-      "total": 5,
-      "source_total": 230,
-      "youtube": 230,
+      "total": 13,
+      "source_total": 122,
+      "youtube": 122,
       "other": 0,
       "removed": {
-        "401": 212,
-        "403": 12,
-        "404": 1
+        "401": 109
       }
     },
     {
