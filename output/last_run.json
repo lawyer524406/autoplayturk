@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-11-29 19:39:20 UTC",
+  "timestamp": "2026-11-29 19:55:28 UTC",
   "mode": "distribution + manifest + conditional EXTVLCOPT + oEmbed check",
-  "elapsed_sec": 1.31,
+  "elapsed_sec": 4.96,
   "oembed_check": {
     "enabled": true,
-    "checked_this_run": 0,
-    "unique_ids": 18557,
+    "checked_this_run": 225,
+    "unique_ids": 18782,
     "remove_embed_disabled": false
   },
   "orphan_outputs": [
@@ -48,11 +48,14 @@
     },
     {
       "file": "kovboy.m3u",
-      "total": 122,
-      "source_total": 122,
-      "youtube": 122,
+      "total": 339,
+      "source_total": 352,
+      "youtube": 352,
       "other": 0,
-      "removed": {}
+      "removed": {
+        "403": 12,
+        "404": 1
+      }
     },
     {
       "file": "sinema.m3u",
