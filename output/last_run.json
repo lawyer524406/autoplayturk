@@ -1,12 +1,12 @@
 {
-  "timestamp": "2026-11-29 19:18:15 UTC",
+  "timestamp": "2026-11-29 19:39:20 UTC",
   "mode": "distribution + manifest + conditional EXTVLCOPT + oEmbed check",
-  "elapsed_sec": 3.59,
+  "elapsed_sec": 1.31,
   "oembed_check": {
     "enabled": true,
-    "checked_this_run": 122,
+    "checked_this_run": 0,
     "unique_ids": 18557,
-    "remove_embed_disabled": true
+    "remove_embed_disabled": false
   },
   "orphan_outputs": [
     "dünyanewstv.m3u",
@@ -48,13 +48,11 @@
     },
     {
       "file": "kovboy.m3u",
-      "total": 13,
+      "total": 122,
       "source_total": 122,
       "youtube": 122,
       "other": 0,
-      "removed": {
-        "401": 109
-      }
+      "removed": {}
     },
     {
       "file": "sinema.m3u",
@@ -98,12 +96,11 @@
     },
     {
       "file": "yabancikarisik.m3u",
-      "total": 1412,
+      "total": 1776,
       "source_total": 1893,
       "youtube": 1893,
       "other": 0,
       "removed": {
-        "401": 364,
         "404": 52,
         "403": 65
       }
@@ -118,49 +115,45 @@
     },
     {
       "file": "yerlikarisik.m3u",
-      "total": 1828,
+      "total": 9814,
       "source_total": 10892,
       "youtube": 10892,
       "other": 0,
       "removed": {
         "403": 925,
-        "401": 7986,
         "404": 153
       }
     },
     {
       "file": "yerlikomedi.m3u",
-      "total": 499,
+      "total": 2285,
       "source_total": 2292,
       "youtube": 2292,
       "other": 0,
       "removed": {
-        "401": 1786,
         "404": 3,
         "403": 4
       }
     },
     {
       "file": "yt_kanal.m3u",
-      "total": 1020,
+      "total": 1655,
       "source_total": 1775,
       "youtube": 1775,
       "other": 0,
       "removed": {
         "403": 78,
-        "404": 42,
-        "401": 635
+        "404": 42
       }
     },
     {
       "file": "yt_kanal1.m3u",
-      "total": 675,
+      "total": 676,
       "source_total": 732,
       "youtube": 732,
       "other": 0,
       "removed": {
         "403": 47,
-        "401": 1,
         "404": 9
       }
     },
@@ -177,14 +170,13 @@
     },
     {
       "file": "yt_kanal3.m3u",
-      "total": 854,
+      "total": 855,
       "source_total": 997,
       "youtube": 997,
       "other": 0,
       "removed": {
         "404": 101,
-        "403": 41,
-        "401": 1
+        "403": 41
       }
     }
   ]
