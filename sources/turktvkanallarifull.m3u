@@ -1,4 +1,4 @@
-#EXTM3U
+#EXTM3U url-tvg="https://iptv-epg.org/files/epg-tr.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://www.open-epg.com/files/turkey3.xml.gz" x-tvg-url="https://iptv-epg.org/files/epg-tr.xml.gz,https://epgshare01.online/epgshare01/epg_ripper_TR1.xml.gz,https://www.open-epg.com/files/turkey3.xml.gz"
 #EXTINF:-1 tvg-id="24.TV.tr" tvg-name="24 TV" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_214.png?v=3" tvg-url="https://www.yirmidort.tv/canli-yayin" tvg-quality="101080" group-title="HABER",24 TV
 https://kanal24-live.lg.mncdn.com/kanal24_turkmedya/live.m3u8
 #EXTINF:-1 tvg-id="24.TV.tr" tvg-name="24 TV" tvg-logo="https://asset.artidijitalmedya.com/image/188x188/channels/v1/logo_214.png?v=3" tvg-url="https://www.yirmidort.tv/canli-yayin" tvg-quality="100000" group-title="HABER",24 TV
