@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-03 14:48:28 UTC",
+  "timestamp": "2026-12-04 08:12:19 UTC",
   "mode": "distribution + manifest + conditional EXTVLCOPT + oEmbed check",
-  "elapsed_sec": 6.76,
+  "elapsed_sec": 67.33,
   "oembed_check": {
     "enabled": true,
-    "checked_this_run": 334,
-    "unique_ids": 18782,
+    "checked_this_run": 8000,
+    "unique_ids": 18569,
     "remove_embed_disabled": false
   },
   "orphan_outputs": [
@@ -48,14 +48,11 @@
     },
     {
       "file": "kovboy.m3u",
-      "total": 339,
-      "source_total": 352,
-      "youtube": 352,
+      "total": 134,
+      "source_total": 134,
+      "youtube": 134,
       "other": 0,
-      "removed": {
-        "403": 12,
-        "404": 1
-      }
+      "removed": {}
     },
     {
       "file": "sinema.m3u",
@@ -99,12 +96,12 @@
     },
     {
       "file": "yabancikarisik.m3u",
-      "total": 1776,
+      "total": 1774,
       "source_total": 1893,
       "youtube": 1893,
       "other": 0,
       "removed": {
-        "404": 52,
+        "404": 54,
         "403": 65
       }
     },
@@ -140,12 +137,12 @@
     },
     {
       "file": "yt_kanal.m3u",
-      "total": 1653,
+      "total": 1654,
       "source_total": 1775,
       "youtube": 1775,
       "other": 0,
       "removed": {
-        "403": 80,
+        "403": 79,
         "404": 42
       }
     },
