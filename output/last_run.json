@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-04 13:16:22 UTC",
+  "timestamp": "2026-12-05 06:57:25 UTC",
   "mode": "distribution + manifest + conditional EXTVLCOPT + oEmbed check",
-  "elapsed_sec": 64.12,
+  "elapsed_sec": 53.09,
   "oembed_check": {
     "enabled": true,
-    "checked_this_run": 3771,
+    "checked_this_run": 3717,
     "unique_ids": 18569,
     "remove_embed_disabled": false
   },
@@ -96,13 +96,13 @@
     },
     {
       "file": "yabancikarisik.m3u",
-      "total": 1773,
+      "total": 1772,
       "source_total": 1893,
       "youtube": 1893,
       "other": 0,
       "removed": {
         "404": 54,
-        "403": 66
+        "403": 67
       }
     },
     {
@@ -126,23 +126,23 @@
     },
     {
       "file": "yerlikomedi.m3u",
-      "total": 2282,
+      "total": 2275,
       "source_total": 2292,
       "youtube": 2292,
       "other": 0,
       "removed": {
-        "404": 6,
+        "404": 13,
         "403": 4
       }
     },
     {
       "file": "yt_kanal.m3u",
-      "total": 1654,
+      "total": 1652,
       "source_total": 1775,
       "youtube": 1775,
       "other": 0,
       "removed": {
-        "403": 79,
+        "403": 81,
         "404": 42
       }
     },
