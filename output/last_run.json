@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-05 06:57:25 UTC",
+  "timestamp": "2026-12-05 20:09:23 UTC",
   "mode": "distribution + manifest + conditional EXTVLCOPT + oEmbed check",
-  "elapsed_sec": 53.09,
+  "elapsed_sec": 49.79,
   "oembed_check": {
     "enabled": true,
-    "checked_this_run": 3717,
+    "checked_this_run": 2951,
     "unique_ids": 18569,
     "remove_embed_disabled": false
   },
@@ -126,23 +126,23 @@
     },
     {
       "file": "yerlikomedi.m3u",
-      "total": 2275,
+      "total": 2274,
       "source_total": 2292,
       "youtube": 2292,
       "other": 0,
       "removed": {
-        "404": 13,
+        "404": 14,
         "403": 4
       }
     },
     {
       "file": "yt_kanal.m3u",
-      "total": 1652,
+      "total": 1650,
       "source_total": 1775,
       "youtube": 1775,
       "other": 0,
       "removed": {
-        "403": 81,
+        "403": 83,
         "404": 42
       }
     },
