@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-11 05:37:26 UTC",
+  "timestamp": "2026-12-12 05:34:16 UTC",
   "mode": "distribution + manifest + conditional EXTVLCOPT + oEmbed check",
-  "elapsed_sec": 118.93,
+  "elapsed_sec": 73.32,
   "oembed_check": {
     "enabled": true,
-    "checked_this_run": 8000,
+    "checked_this_run": 5466,
     "unique_ids": 18569,
     "remove_embed_disabled": false
   },
@@ -96,12 +96,12 @@
     },
     {
       "file": "yabancikarisik.m3u",
-      "total": 1770,
+      "total": 1768,
       "source_total": 1893,
       "youtube": 1893,
       "other": 0,
       "removed": {
-        "403": 69,
+        "403": 71,
         "404": 54
       }
     },
@@ -137,24 +137,24 @@
     },
     {
       "file": "yt_kanal.m3u",
-      "total": 1650,
+      "total": 1649,
       "source_total": 1775,
       "youtube": 1775,
       "other": 0,
       "removed": {
-        "403": 83,
+        "403": 84,
         "404": 42
       }
     },
     {
       "file": "yt_kanal1.m3u",
-      "total": 676,
+      "total": 675,
       "source_total": 732,
       "youtube": 732,
       "other": 0,
       "removed": {
         "403": 47,
-        "404": 9
+        "404": 10
       }
     },
     {
@@ -170,13 +170,13 @@
     },
     {
       "file": "yt_kanal3.m3u",
-      "total": 855,
+      "total": 843,
       "source_total": 997,
       "youtube": 997,
       "other": 0,
       "removed": {
-        "404": 101,
-        "403": 41
+        "404": 111,
+        "403": 43
       }
     }
   ]
