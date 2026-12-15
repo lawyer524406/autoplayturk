@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-14 03:32:45 UTC",
+  "timestamp": "2026-12-15 09:51:14 UTC",
   "mode": "distribution + manifest + conditional EXTVLCOPT + oEmbed check",
-  "elapsed_sec": 0.98,
+  "elapsed_sec": 82.57,
   "oembed_check": {
     "enabled": true,
-    "checked_this_run": 18,
+    "checked_this_run": 8000,
     "unique_ids": 18569,
     "remove_embed_disabled": false
   },
@@ -96,12 +96,12 @@
     },
     {
       "file": "yabancikarisik.m3u",
-      "total": 1766,
+      "total": 1767,
       "source_total": 1893,
       "youtube": 1893,
       "other": 0,
       "removed": {
-        "403": 73,
+        "403": 72,
         "404": 54
       }
     },
