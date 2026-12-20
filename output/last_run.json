@@ -1,11 +1,11 @@
 {
-  "timestamp": "2026-12-20 04:25:48 UTC",
+  "timestamp": "2026-12-20 12:10:36 UTC",
   "mode": "distribution + manifest + conditional EXTVLCOPT + oEmbed check",
-  "elapsed_sec": 73.64,
+  "elapsed_sec": 1.5,
   "oembed_check": {
     "enabled": true,
-    "checked_this_run": 4961,
-    "unique_ids": 18569,
+    "checked_this_run": 3,
+    "unique_ids": 18568,
     "remove_embed_disabled": false
   },
   "orphan_outputs": [
@@ -66,10 +66,10 @@
     },
     {
       "file": "turktvkanallarifull.m3u",
-      "total": 1244,
-      "source_total": 1244,
-      "youtube": 16,
-      "other": 1228,
+      "total": 1226,
+      "source_total": 1226,
+      "youtube": 15,
+      "other": 1211,
       "removed": {}
     },
     {

@@ -1,7 +1,7 @@
 {
   "name": "AutoPlayTurk Resolver",
   "version": 1,
-  "timestamp": "2026-12-20 04:25:48 UTC",
+  "timestamp": "2026-12-20 12:10:36 UTC",
   "lists": [
     {
       "name": "NetSinema",
@@ -50,7 +50,7 @@
       "file": "turktvkanallarifull.m3u",
       "tab": "tv",
       "url": "https://raw.githubusercontent.com/lawyer524406/autoplayturk/main/output/turktvkanallarifull.m3u",
-      "totalChannels": 1244
+      "totalChannels": 1226
     },
     {
       "name": "turkvedunyaradyolari",
