@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-19 16:48:38 UTC",
+  "timestamp": "2026-12-20 04:25:48 UTC",
   "mode": "distribution + manifest + conditional EXTVLCOPT + oEmbed check",
-  "elapsed_sec": 89.25,
+  "elapsed_sec": 73.64,
   "oembed_check": {
     "enabled": true,
-    "checked_this_run": 5590,
+    "checked_this_run": 4961,
     "unique_ids": 18569,
     "remove_embed_disabled": false
   },
@@ -172,13 +172,13 @@
     },
     {
       "file": "yt_kanal3.m3u",
-      "total": 830,
+      "total": 821,
       "source_total": 997,
       "youtube": 997,
       "other": 0,
       "removed": {
-        "404": 119,
-        "403": 48
+        "404": 125,
+        "403": 51
       }
     }
   ]
