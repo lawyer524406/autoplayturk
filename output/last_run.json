@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-26 05:17:27 UTC",
+  "timestamp": "2026-12-26 17:31:26 UTC",
   "mode": "distribution + manifest + conditional EXTVLCOPT + oEmbed check",
-  "elapsed_sec": 21.09,
+  "elapsed_sec": 34.51,
   "oembed_check": {
     "enabled": true,
-    "checked_this_run": 1855,
+    "checked_this_run": 3743,
     "unique_ids": 18568,
     "remove_embed_disabled": false
   },
@@ -98,12 +98,12 @@
     },
     {
       "file": "yabancikarisik.m3u",
-      "total": 1766,
+      "total": 1764,
       "source_total": 1893,
       "youtube": 1893,
       "other": 0,
       "removed": {
-        "403": 73,
+        "403": 75,
         "404": 54
       }
     },
@@ -139,13 +139,13 @@
     },
     {
       "file": "yt_kanal.m3u",
-      "total": 1645,
+      "total": 1642,
       "source_total": 1775,
       "youtube": 1775,
       "other": 0,
       "removed": {
-        "403": 88,
-        "404": 42
+        "403": 90,
+        "404": 43
       }
     },
     {
