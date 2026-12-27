@@ -1,10 +1,10 @@
 {
-  "timestamp": "2026-12-26 17:31:26 UTC",
+  "timestamp": "2026-12-27 05:03:45 UTC",
   "mode": "distribution + manifest + conditional EXTVLCOPT + oEmbed check",
-  "elapsed_sec": 34.51,
+  "elapsed_sec": 55.04,
   "oembed_check": {
     "enabled": true,
-    "checked_this_run": 3743,
+    "checked_this_run": 4952,
     "unique_ids": 18568,
     "remove_embed_disabled": false
   },
@@ -139,13 +139,13 @@
     },
     {
       "file": "yt_kanal.m3u",
-      "total": 1642,
+      "total": 1639,
       "source_total": 1775,
       "youtube": 1775,
       "other": 0,
       "removed": {
         "403": 90,
-        "404": 43
+        "404": 46
       }
     },
     {
@@ -161,12 +161,12 @@
     },
     {
       "file": "yt_kanal2.m3u",
-      "total": 3046,
+      "total": 3045,
       "source_total": 3054,
       "youtube": 3054,
       "other": 0,
       "removed": {
-        "403": 7,
+        "403": 8,
         "404": 1
       }
     },
