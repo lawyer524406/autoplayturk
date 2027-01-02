@@ -1,10 +1,10 @@
 {
-  "timestamp": "2027-01-01 19:38:20 UTC",
+  "timestamp": "2027-01-02 05:32:20 UTC",
   "mode": "distribution + manifest + conditional EXTVLCOPT + oEmbed check",
-  "elapsed_sec": 30.12,
+  "elapsed_sec": 0.94,
   "oembed_check": {
     "enabled": true,
-    "checked_this_run": 1855,
+    "checked_this_run": 13,
     "unique_ids": 18568,
     "remove_embed_disabled": false
   },
